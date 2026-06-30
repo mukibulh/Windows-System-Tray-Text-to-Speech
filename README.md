@@ -33,7 +33,7 @@ A lightweight, always-on Windows system-tray utility that reads selected text al
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/supertonic-tts.git
+   git clone https://github.com/mukibulh/supertonic-tts.git
    cd supertonic-tts
    ```
 
