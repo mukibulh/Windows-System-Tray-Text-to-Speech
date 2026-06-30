@@ -1,0 +1,19 @@
+# Direct dependencies, pinned to the versions known to work together on
+# Windows + Python 3.14. To recreate the environment on a new machine:
+#
+#   py -3.14 -m venv venv
+#   venv\Scripts\pip install -r requirements.txt
+#
+# Notes:
+#   - `supertonic` will auto-download the supertonic-3 ONNX weights on first run.
+#   - `keyboard` is used only for global hotkey registration.
+#   - `pyautogui` is used for the Ctrl+C copy (SendInput-based, reliable in browsers).
+
+supertonic==1.3.1
+sounddevice==0.5.5
+pyperclip==1.11.0
+pyautogui==0.9.54
+keyboard==0.13.5
+pystray==0.19.5
+Pillow==12.2.0
+numpy==2.4.6
